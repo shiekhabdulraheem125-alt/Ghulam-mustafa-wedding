@@ -1,252 +1,50 @@
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#17120d">
-<meta name="description" content="Wedding invitation of Ghulam Mustafa and Sheikh Hamna Waqas">
-<title>Ghulam Mustafa &amp; Sheikh Hamna Waqas | Wedding Invitation</title>
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap');
-:root{--gold:#d9b66f;--gold2:#f4dfaa;--ink:#17120d;--cream:#f8f1e4;--muted:#c9b995}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--ink);color:var(--cream);font-family:'DM Sans',sans-serif}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.12;background-image:radial-gradient(#e8c980 .7px,transparent .7px);background-size:19px 19px}
-a{color:inherit}
-.hero{min-height:100svh;display:grid;place-items:center;padding:30px 18px;text-align:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at center,#40301c 0,#21190f 46%,#120f0b 100%)}
-.frame{width:min(760px,100%);border:1px solid rgba(217,182,111,.65);padding:clamp(28px,7vw,66px) 20px;position:relative;box-shadow:0 0 0 8px rgba(217,182,111,.06),0 20px 80px #0008}
-.frame:before,.frame:after{content:"✦";position:absolute;color:var(--gold);font-size:23px}
-.frame:before{top:12px;left:14px}.frame:after{bottom:12px;right:14px}
-.eyebrow{letter-spacing:.2em;text-transform:uppercase;color:var(--gold2);font-size:11px}
-.bismillah{font-family:serif;font-size:clamp(27px,6vw,40px);color:var(--gold2);margin:0 0 12px;line-height:1.8}
-.hero-verse{font-family:serif;font-size:clamp(25px,5vw,34px);color:var(--gold2);line-height:1.8;margin:8px 0}
-.hero-translation{color:var(--muted);font-family:'Cormorant Garamond',serif;font-size:19px;margin:0 0 20px}
-.family-intro{margin:20px auto 16px;display:grid;gap:7px;color:var(--gold2);font-family:'Cormorant Garamond',serif;font-size:clamp(19px,4vw,24px);line-height:1.35}
-.family-intro p{margin:0}
-.together{color:var(--gold);font-size:12px;letter-spacing:.16em;text-transform:uppercase;margin:18px 0 12px}
-h1,h2,h3,.names,.event-title{font-family:'Cormorant Garamond',serif;font-weight:500}
-h1{font-size:clamp(43px,9vw,78px);line-height:.98;margin:22px 0;color:var(--gold2)}
-.amp{font-size:35px;color:var(--gold);display:block;margin:10px}
-.subtitle{color:var(--muted);font-size:13px;letter-spacing:.12em;text-transform:uppercase}
-.ornament{color:var(--gold);font-size:24px;letter-spacing:12px;margin:24px 0}
-.hero-date{font-family:'Cormorant Garamond',serif;font-size:24px;color:var(--gold2)}
-.scroll{display:inline-block;margin-top:25px;text-decoration:none;border:1px solid var(--gold);padding:12px 22px;color:var(--gold2);font-size:11px;letter-spacing:.15em;text-transform:uppercase}
-section{padding:74px 18px;position:relative}
-.light{background:var(--cream);color:#2a2116}
-.inner{width:min(920px,100%);margin:auto;text-align:center}
-.section-kicker{font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:#a77c37}
-h2{font-size:clamp(34px,6vw,52px);margin:8px 0 20px;color:inherit}
-.events{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
-.event{border:1px solid rgba(184,142,67,.55);padding:26px 17px;background:linear-gradient(145deg,#2b2115,#19130d);min-height:260px;display:flex;flex-direction:column;align-items:center;justify-content:center}
-.event .event-title{font-size:34px;color:var(--gold2);margin:8px 0}
-.event .date{font-family:'Cormorant Garamond',serif;font-size:23px;color:var(--gold)}
-.event p{font-size:12px;line-height:1.8;color:#d5c8ae;margin:5px 0}
-.maplink,.rsvp,.share{display:inline-block;text-decoration:none;background:var(--gold);color:#21170b;padding:11px 16px;margin-top:12px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;border:0;cursor:pointer}
-.countdown{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:28px 0}
-.unit{min-width:76px;border:1px solid rgba(217,182,111,.55);padding:13px 10px}
-.unit strong{display:block;font:36px 'Cormorant Garamond',serif;color:var(--gold2)}
-.unit span{font-size:9px;letter-spacing:.16em;color:var(--muted)}
-.translation{max-width:650px;margin:12px auto;color:#77664d;font-size:14px;line-height:1.8}
-.scratch-wrap{width:min(360px,90vw);height:110px;margin:28px auto 0;position:relative;border:1px solid #b88e43;background:#241a10;overflow:hidden;touch-action:none}
-.scratch-under{position:absolute;inset:0;display:grid;place-items:center;font:25px 'Cormorant Garamond',serif;color:var(--gold2)}
-#scratch{position:absolute;inset:0;width:100%;height:100%;touch-action:none}
-.photos{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin:30px auto;max-width:750px}
-.photo-card{border:1px solid rgba(217,182,111,.6);padding:10px;background:#241a10}
-.photo-card img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
-.photo-card p{color:var(--gold2);font:22px 'Cormorant Garamond',serif;margin:12px 0 5px}
-.music-player{max-width:450px;margin:25px auto 0;padding:18px;border:1px solid rgba(217,182,111,.6);background:#241a10}
-.music-player p{color:var(--gold2);font-family:'Cormorant Garamond',serif;font-size:21px}
-.music-video{width:100%;aspect-ratio:16/9;border:0;display:block}
-.names-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:30px auto 0;max-width:850px}
-.name-card{border-bottom:1px solid #d4bd91;padding:14px 6px;font:21px 'Cormorant Garamond',serif}
-.actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:25px}
-footer{text-align:center;padding:34px 15px;color:#b9a57e;font-size:11px;letter-spacing:.1em}
-@media(max-width:700px){.events{grid-template-columns:1fr}.event{min-height:220px}.names-grid{grid-template-columns:repeat(2,1fr)}.photos{grid-template-columns:1fr;max-width:400px}}
-</style>
-</head>
-<body>
-<header class="hero">
- <div class="frame">
-  <p class="bismillah" lang="ar">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
-  <p class="hero-verse" lang="ar" dir="rtl">وَخَلَقْنَاكُمْ أَزْوَاجًا</p>
-  <p class="hero-translation">“And We created you in pairs.”<br>Surah An-Naba, 78:8</p>
-  <div class="family-intro">
-   <p>Mr. &amp; Mrs. Ghulam Rasool (Late)</p>
-   <p>Mr. Sheikh Nadeem Rasool (Late)</p>
-   <p>Ms. Nafisa Nadeem</p>
-  </div>
-  <p class="together">Together with this family</p>
-  <p class="subtitle">Request the honour of your presence at the wedding celebration of</p>
-  <h1>Ghulam Mustafa <span class="amp">&amp;</span> Sheikh Hamna Waqas</h1>
-  <div class="ornament">✧ ❖ ✧</div>
-  <p class="hero-date">16 — 18 December 2026</p>
-  <a class="scroll" href="#invitation" id="openInvitation">Tap to Open Invitation</a>
- </div>
-</header>
+// YouTube wedding music
+let weddingPlayer = null;
+let invitationOpened = false;
+let youtubePlayerReady = false;
 
-<section id="invitation">
- <div class="inner">
-  <div class="section-kicker">Save the dates</div><h2>Wedding Celebrations</h2>
-  <div class="events">
-   <article class="event"><div class="section-kicker">Celebration One</div><div class="event-title">Mehndi</div><div class="date">16 December 2026</div><p>6:00 PM</p><p><strong>Grand Marquee</strong><br>Airport Chowk, Gujrat</p><a class="maplink" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Grand+Marquee+Airport+Chowk+Gujrat+Pakistan">Get Directions</a></article>
-   <article class="event"><div class="section-kicker">Celebration Two</div><div class="event-title">Barat</div><div class="date">17 December 2026</div><p>Departure: 1:00 PM</p><p><strong>Karam Events</strong><br>Faisalabad Bypass Road, Sheikhupura</p><a class="maplink" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Karam+Events+Faisalabad+Bypass+Road+Sheikhupura+Pakistan">Get Directions</a></article>
-   <article class="event"><div class="section-kicker">Celebration Three</div><div class="event-title">Walima</div><div class="date">18 December 2026</div><p>6:00 PM</p><p><strong>Grand Marquee</strong><br>Airport Chowk, Gujrat</p><a class="maplink" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Grand+Marquee+Airport+Chowk+Gujrat+Pakistan">Get Directions</a></article>
-  </div>
- </div>
-</section>
+function onYouTubeIframeAPIReady() {
+  weddingPlayer = new YT.Player('musicVideo', {
+    width: '100%',
+    height: '100%',
+    videoId: 'z_B0PF8Ug00',
+    playerVars: {
+      autoplay: 0,
+      controls: 1,
+      loop: 1,
+      playlist: 'z_B0PF8Ug00',
+      playsinline: 1,
+      rel: 0
+    },
+    events: {
+      onReady: function(event) {
+        youtubePlayerReady = true;
 
-<section class="light">
- <div class="inner">
-  <div class="section-kicker">The big day is approaching</div><h2>Wedding Countdown</h2>
-  <div class="countdown" id="countdown">
-   <div class="unit"><strong id="days">--</strong><span>DAYS</span></div><div class="unit"><strong id="hours">--</strong><span>HOURS</span></div><div class="unit"><strong id="minutes">--</strong><span>MINUTES</span></div><div class="unit"><strong id="seconds">--</strong><span>SECONDS</span></div>
-  </div>
-  <p class="section-kicker">A little surprise</p><h2>Scratch to Reveal</h2>
-  <p class="translation">Use your finger or mouse to scratch and reveal the wedding dates.</p>
-  <div class="scratch-wrap"><div class="scratch-under">16 • 17 • 18 December 2026</div><canvas id="scratch"></canvas></div>
- </div>
-</section>
-
-<section>
- <div class="inner"><div class="section-kicker">With love and prayers</div><h2>Our Childhood Memories</h2>
-  <div class="photos">
-   <div class="photo-card"><img src="file_000000005a8c820781d49bd68583ccd6.webp" alt="Ghulam Mustafa childhood photo"><p>Ghulam Mustafa</p></div>
-   <div class="photo-card"><img src="file_000000009a2c82119d9107a9d4ca693e.webp" alt="Sheikh Hamna Waqas childhood photo"><p>Sheikh Hamna Waqas</p></div>
-  </div>
- </div>
-</section>
-
-<section class="light">
- <div class="inner"><div class="section-kicker">A melody for our special day</div><h2>Wedding Music</h2>
-  <div class="music-player">
-   <p>Our Wedding Song</p>
-   <div id="musicVideo" class="music-video"></div>
-   <p class="translation">Our wedding song will start when you open the invitation.</p>
-  </div>
- </div>
-</section>
-
-<section class="light">
- <div class="inner"><div class="section-kicker">Kindly respond</div><h2>RSVP</h2><p class="translation">With best wishes and warm regards</p>
-  <div class="names-grid">
-   <div class="name-card">Sheikh Amjad Rasool &amp; Brother</div><div class="name-card">Sheikh Umar Rasheed Chand</div><div class="name-card">Sheikh Abdul Islam</div><div class="name-card">Sheikh Abdul Raheem</div><div class="name-card">Sheikh Abdul Basit</div><div class="name-card">Sheikh Abdul Hadi</div>
-  </div>
-  <div class="actions">
-   <a class="rsvp" href="https://wa.me/923207842022?text=Assalam-o-Alaikum%2C%20I%20would%20like%20to%20RSVP%20for%20the%20wedding." target="_blank" rel="noopener">RSVP – Abdul Raheem</a>
-   <a class="rsvp" href="https://wa.me/923117958528?text=Assalam-o-Alaikum%2C%20I%20would%20like%20to%20RSVP%20for%20the%20wedding." target="_blank" rel="noopener">RSVP – Abdul Islam</a>
-   <button class="share" id="share" type="button">Share Invitation</button>
-  </div>
- </div>
-</section>
-<footer>WITH LOVE &amp; BLESSINGS · GHULAM MUSTAFA &amp; SHEIKH HAMNA WAQAS</footer>
-
-<script>
-const target = new Date('2026-12-16T18:00:00+05:00').getTime();
-function tick(){
- const diff=target-Date.now();
- if(diff<=0){document.getElementById('countdown').innerHTML='<p>The celebrations have begun! ❤️</p>';return;}
- const vals={days:Math.floor(diff/86400000),hours:Math.floor(diff%86400000/3600000),minutes:Math.floor(diff%3600000/60000),seconds:Math.floor(diff%60000/1000)};
- Object.entries(vals).forEach(([k,v])=>{const el=document.getElementById(k);if(el)el.textContent=String(v).padStart(2,'0');});
-}
-tick();setInterval(tick,1000);
-
-// Scratch-to-reveal
-const canvas=document.getElementById('scratch');
-const ctx=canvas.getContext('2d');
-let scratching=false,revealed=false;
-function setupScratch(){
- const r=canvas.getBoundingClientRect(),dpr=window.devicePixelRatio||1;
- canvas.width=Math.round(r.width*dpr);canvas.height=Math.round(r.height*dpr);
- ctx.setTransform(dpr,0,0,dpr,0,0);
- ctx.globalCompositeOperation='source-over';
- ctx.fillStyle='#b9a06d';ctx.fillRect(0,0,r.width,r.height);
- ctx.fillStyle='#392817';ctx.font='600 13px "DM Sans",sans-serif';ctx.textAlign='center';
- ctx.fillText('SCRATCH HERE ✦',r.width/2,r.height/2+5);
- ctx.globalCompositeOperation='destination-out';
-}
-setupScratch();
-function confettiBurst(){
- const colors=['#d9b66f','#f4dfaa','#ffffff','#e7a83e'];
- for(let i=0;i<85;i++){
-  const piece=document.createElement('span');piece.textContent=['✦','✧','•'][i%3];
-  Object.assign(piece.style,{position:'fixed',left:(innerWidth/2+(Math.random()-.5)*140)+'px',top:'48%',color:colors[i%colors.length],fontSize:(12+Math.random()*15)+'px',pointerEvents:'none',zIndex:'99999',transition:'transform 1.5s ease-out, opacity 1.5s ease-out'});
-  document.body.appendChild(piece);
-  requestAnimationFrame(()=>{piece.style.transform=`translate(${(Math.random()-.5)*460}px,${Math.random()*520}px) rotate(${Math.random()*720}deg)`;piece.style.opacity='0';});
-  setTimeout(()=>piece.remove(),1600);
- }
-}
-function checkScratch(){
- if(revealed)return;
- const pixels=ctx.getImageData(0,0,canvas.width,canvas.height).data;
- let cleared=0;
- for(let i=3;i<pixels.length;i+=4)if(pixels[i]<80)cleared++;
- if(cleared/(pixels.length/4)>.35){
-  revealed=true;canvas.style.transition='opacity .45s';canvas.style.opacity='0';
-  confettiBurst();
- }
-}
-function erase(e){
- if(!scratching||revealed)return;
- const r=canvas.getBoundingClientRect();
- ctx.beginPath();ctx.arc(e.clientX-r.left,e.clientY-r.top,21,0,Math.PI*2);ctx.fill();
- checkScratch();
-}
-canvas.addEventListener('pointerdown',e=>{if(revealed)return;scratching=true;canvas.setPointerCapture(e.pointerId);erase(e);});
-canvas.addEventListener('pointermove',erase);
-canvas.addEventListener('pointerup',()=>scratching=false);
-canvas.addEventListener('pointercancel',()=>scratching=false);
-
-// New YouTube wedding music
-let weddingPlayer;
-let invitationOpened=false;
-
-function onYouTubeIframeAPIReady(){
- weddingPlayer=new YT.Player('musicVideo',{
-  height:'100%',
-  width:'100%',
-  videoId:'z_B0PF8Ug00',
-  playerVars:{
-   autoplay:0,
-   controls:1,
-   loop:1,
-   playlist:'z_B0PF8Ug00',
-   playsinline:1,
-   rel:0
-  },
-  events:{
-   onReady:function(){
-    if(invitationOpened){
-     weddingPlayer.playVideo();
+        if (invitationOpened) {
+          event.target.playVideo();
+        }
+      }
     }
-   }
-  }
- });
+  });
 }
 
 // Load YouTube player API
-const youtubeScript=document.createElement('script');
-youtubeScript.src='https://www.youtube.com/iframe_api';
+const youtubeScript = document.createElement('script');
+youtubeScript.src = 'https://www.youtube.com/iframe_api';
 document.head.appendChild(youtubeScript);
 
-// Start music when guest taps the existing invitation button
-document.getElementById('openInvitation').addEventListener('click',function(e){
- e.preventDefault();
- invitationOpened=true;
+// Play music when guest opens invitation
+document.getElementById('openInvitation').addEventListener('click', function(e) {
+  e.preventDefault();
 
- if(weddingPlayer && typeof weddingPlayer.playVideo==='function'){
-  weddingPlayer.playVideo();
- }
+  invitationOpened = true;
 
- document.getElementById('invitation').scrollIntoView({behavior:'smooth'});
+  if (youtubePlayerReady && weddingPlayer) {
+    weddingPlayer.playVideo();
+  }
+
+  document.getElementById('invitation').scrollIntoView({
+    behavior: 'smooth'
+  });
 });
-
-document.getElementById('share').addEventListener('click',async()=>{
- const data={title:'Wedding Invitation',text:'You are warmly invited to celebrate the wedding of Ghulam Mustafa & Sheikh Hamna Waqas.',url:location.href};
- if(navigator.share){try{await navigator.share(data);}catch(e){}}
- else{try{await navigator.clipboard.writeText(location.href);alert('Invitation link copied!');}catch(e){alert('Copy the website address from your browser to share it.');}}
-});
-</script>
-</body>
-</html>
